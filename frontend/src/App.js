@@ -289,17 +289,6 @@ export default function App() {
             </button>
 
             <a
-              href="https://www.linkedin.com/in/aman-chauhan2001/"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="flex items-center gap-1.5 px-3 py-1.5 text-xs font-semibold text-slate-700 bg-white hover:bg-slate-50 border border-slate-200 rounded-lg shadow-2xs hover:shadow-xs transition-all"
-            >
-              <Linkedin size={14} className="text-[#0A66C2]" />
-              <span className="hidden sm:inline text-slate-500 font-normal">By</span>
-              <span className="font-bold">Aman Chauhan</span>
-            </a>
-
-            <a
               href="https://github.com/AmanChauhan7010/IllumiRefine-AI.git"
               target="_blank"
               rel="noopener noreferrer"
@@ -866,16 +855,6 @@ export default function App() {
             >
               <Github size={13} />
               <span>Repository</span>
-            </a>
-            <span>•</span>
-            <a
-              href="https://www.linkedin.com/in/aman-chauhan2001/"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="hover:text-[#0A66C2] font-semibold transition-colors flex items-center gap-1"
-            >
-              <Linkedin size={13} />
-              <span>Aman Chauhan</span>
             </a>
           </div>
         </div>
